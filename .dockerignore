@@ -1,0 +1,10 @@
+.venv
+__pycache__
+.pytest_cache
+.ruff_cache
+*.pyc
+*.egg-info
+.git
+.github
+docs
+BREDG-Engineering Developer Candidate Assignment - Scale - 2025 1 (2).pdf
